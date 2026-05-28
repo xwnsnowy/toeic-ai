@@ -1,0 +1,342 @@
+[
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "passive_voice",
+    "difficulty": "easy",
+    "prompt": "The monthly report was _____ by the accounting team yesterday.",
+    "options": {
+      "A": "prepare",
+      "B": "prepared",
+      "C": "preparing",
+      "D": "prepares"
+    },
+    "correctAnswer": "B",
+    "explanation": "Câu dùng bị động ở quá khứ: was + quá khứ phân từ. Đáp án đúng là prepared.",
+    "evidence": "was _____ by the accounting team",
+    "errorType": "verb_form"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "subject_verb_agreement",
+    "difficulty": "easy",
+    "prompt": "Each of the new employees _____ a security badge at reception.",
+    "options": {
+      "A": "receive",
+      "B": "receives",
+      "C": "receiving",
+      "D": "to receive"
+    },
+    "correctAnswer": "B",
+    "explanation": "Chủ ngữ Each là số ít, nên động từ hiện tại đơn cần thêm -s: receives.",
+    "evidence": "Each of the new employees",
+    "errorType": "subject_verb_agreement"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "preposition",
+    "difficulty": "easy",
+    "prompt": "Please submit the signed contract _____ Friday afternoon.",
+    "options": {
+      "A": "by",
+      "B": "under",
+      "C": "along",
+      "D": "inside"
+    },
+    "correctAnswer": "A",
+    "explanation": "By dùng để nói hạn chót không muộn hơn một thời điểm. Cụm đúng là by Friday afternoon.",
+    "evidence": "submit the signed contract _____ Friday afternoon",
+    "errorType": "preposition"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "word_form",
+    "difficulty": "medium",
+    "prompt": "The director gave a brief _____ of the new marketing plan.",
+    "options": {
+      "A": "explain",
+      "B": "explained",
+      "C": "explanation",
+      "D": "explanatory"
+    },
+    "correctAnswer": "C",
+    "explanation": "Sau tính từ brief cần một danh từ. Explanation là danh từ phù hợp với nghĩa 'lời giải thích/tóm tắt'.",
+    "evidence": "a brief _____ of",
+    "errorType": "word_form"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "conjunction",
+    "difficulty": "medium",
+    "prompt": "The shipment will be delayed _____ the roads are closed after the storm.",
+    "options": {
+      "A": "although",
+      "B": "because",
+      "C": "unless",
+      "D": "while"
+    },
+    "correctAnswer": "B",
+    "explanation": "Mệnh đề sau nêu lý do cho việc hàng bị trễ, nên dùng because.",
+    "evidence": "delayed _____ the roads are closed",
+    "errorType": "conjunction"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "tense",
+    "difficulty": "medium",
+    "prompt": "The technicians _____ the software update before the office opens tomorrow.",
+    "options": {
+      "A": "complete",
+      "B": "completed",
+      "C": "will complete",
+      "D": "have completed"
+    },
+    "correctAnswer": "C",
+    "explanation": "Tomorrow chỉ tương lai, nên dùng will complete để diễn tả hành động sẽ xảy ra.",
+    "evidence": "before the office opens tomorrow",
+    "errorType": "tense"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "comparative",
+    "difficulty": "easy",
+    "prompt": "This printer is _____ than the one in the conference room.",
+    "options": {
+      "A": "fast",
+      "B": "faster",
+      "C": "fastest",
+      "D": "more fast"
+    },
+    "correctAnswer": "B",
+    "explanation": "Than báo hiệu cấu trúc so sánh hơn. Với tính từ ngắn fast, dùng faster.",
+    "evidence": "_____ than",
+    "errorType": "comparative"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "relative_clause",
+    "difficulty": "hard",
+    "prompt": "The consultant _____ designed the new workflow will visit our office next week.",
+    "options": {
+      "A": "who",
+      "B": "which",
+      "C": "whose",
+      "D": "where"
+    },
+    "correctAnswer": "A",
+    "explanation": "The consultant là người và đóng vai trò chủ ngữ trong mệnh đề quan hệ, nên dùng who.",
+    "evidence": "The consultant _____ designed",
+    "errorType": "relative_clause"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "modal_verb",
+    "difficulty": "easy",
+    "prompt": "Visitors _____ wear identification badges while inside the factory.",
+    "options": {
+      "A": "must",
+      "B": "would",
+      "C": "might",
+      "D": "used"
+    },
+    "correctAnswer": "A",
+    "explanation": "Câu nói về quy định bắt buộc trong nhà máy, nên dùng must.",
+    "evidence": "wear identification badges while inside the factory",
+    "errorType": "modal_verb"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "pronoun",
+    "difficulty": "medium",
+    "prompt": "Ms. Carter asked the interns to send _____ final drafts by noon.",
+    "options": {
+      "A": "they",
+      "B": "them",
+      "C": "their",
+      "D": "theirs"
+    },
+    "correctAnswer": "C",
+    "explanation": "Trước danh từ final drafts cần tính từ sở hữu. Their là lựa chọn đúng.",
+    "evidence": "_____ final drafts",
+    "errorType": "pronoun"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "article",
+    "difficulty": "easy",
+    "prompt": "The company opened _____ office in Singapore last year.",
+    "options": {
+      "A": "a",
+      "B": "an",
+      "C": "the",
+      "D": "no article"
+    },
+    "correctAnswer": "B",
+    "explanation": "Office bắt đầu bằng âm nguyên âm, và đây là một văn phòng chưa xác định trước, nên dùng an.",
+    "evidence": "opened _____ office",
+    "errorType": "article"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "word_form",
+    "difficulty": "medium",
+    "prompt": "The team worked _____ to finish the client presentation on time.",
+    "options": {
+      "A": "quick",
+      "B": "quicken",
+      "C": "quickly",
+      "D": "quickness"
+    },
+    "correctAnswer": "C",
+    "explanation": "Động từ worked cần trạng từ bổ nghĩa. Quickly là trạng từ đúng.",
+    "evidence": "worked _____ to finish",
+    "errorType": "word_form"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "preposition",
+    "difficulty": "medium",
+    "prompt": "The training session will take place _____ the main auditorium.",
+    "options": {
+      "A": "at",
+      "B": "on",
+      "C": "to",
+      "D": "from"
+    },
+    "correctAnswer": "A",
+    "explanation": "Take place at + địa điểm cụ thể là cách dùng tự nhiên trong câu này.",
+    "evidence": "take place _____ the main auditorium",
+    "errorType": "preposition"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "verb_form",
+    "difficulty": "hard",
+    "prompt": "To reduce costs, the branch manager suggested _____ supplies in bulk.",
+    "options": {
+      "A": "order",
+      "B": "ordered",
+      "C": "ordering",
+      "D": "to ordering"
+    },
+    "correctAnswer": "C",
+    "explanation": "Suggest thường đi với V-ing khi đề xuất một hành động. Đáp án đúng là ordering.",
+    "evidence": "suggested _____ supplies",
+    "errorType": "verb_form"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "conjunction",
+    "difficulty": "hard",
+    "prompt": "The lobby will remain open _____ the renovation work is completed.",
+    "options": {
+      "A": "until",
+      "B": "during",
+      "C": "despite",
+      "D": "throughout"
+    },
+    "correctAnswer": "A",
+    "explanation": "Sau chỗ trống là một mệnh đề đầy đủ, và nghĩa là 'cho đến khi', nên dùng until.",
+    "evidence": "remain open _____ the renovation work is completed",
+    "errorType": "conjunction"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "vocabulary",
+    "difficulty": "medium",
+    "prompt": "The airline announced a new policy for passengers with excess _____.",
+    "options": {
+      "A": "luggage",
+      "B": "recipe",
+      "C": "invoice",
+      "D": "agenda"
+    },
+    "correctAnswer": "A",
+    "explanation": "Excess luggage nghĩa là hành lý vượt quá mức cho phép. Các lựa chọn khác không hợp ngữ cảnh hàng không.",
+    "evidence": "passengers with excess",
+    "errorType": "vocabulary"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "passive_voice",
+    "difficulty": "medium",
+    "prompt": "All customer complaints should be _____ within two business days.",
+    "options": {
+      "A": "respond",
+      "B": "responding",
+      "C": "responded",
+      "D": "responds"
+    },
+    "correctAnswer": "C",
+    "explanation": "Sau should be trong cấu trúc bị động cần quá khứ phân từ. Đáp án đúng là responded.",
+    "evidence": "should be _____",
+    "errorType": "verb_form"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "subject_verb_agreement",
+    "difficulty": "hard",
+    "prompt": "Neither the supervisor nor the assistants _____ available after 6 p.m.",
+    "options": {
+      "A": "is",
+      "B": "are",
+      "C": "be",
+      "D": "being"
+    },
+    "correctAnswer": "B",
+    "explanation": "Với neither...nor, động từ hòa hợp với chủ ngữ gần nhất. Assistants là số nhiều, nên dùng are.",
+    "evidence": "nor the assistants",
+    "errorType": "subject_verb_agreement"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "tense",
+    "difficulty": "medium",
+    "prompt": "By the time the seminar begins, the staff _____ all registration packets.",
+    "options": {
+      "A": "will prepare",
+      "B": "will have prepared",
+      "C": "prepared",
+      "D": "prepare"
+    },
+    "correctAnswer": "B",
+    "explanation": "By the time + hiện tại đơn diễn tả một mốc tương lai; hành động hoàn tất trước mốc đó dùng tương lai hoàn thành: will have prepared.",
+    "evidence": "By the time the seminar begins",
+    "errorType": "tense"
+  },
+  {
+    "part": 5,
+    "type": "incomplete_sentence",
+    "skill": "word_form",
+    "difficulty": "hard",
+    "prompt": "The finance department reviewed the proposal _____ before approving it.",
+    "options": {
+      "A": "care",
+      "B": "careful",
+      "C": "carefully",
+      "D": "carefulness"
+    },
+    "correctAnswer": "C",
+    "explanation": "Động từ reviewed cần trạng từ bổ nghĩa. Carefully diễn tả cách bộ phận tài chính xem xét đề xuất.",
+    "evidence": "reviewed the proposal _____",
+    "errorType": "word_form"
+  }
+]

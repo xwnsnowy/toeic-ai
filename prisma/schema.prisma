@@ -1,0 +1,202 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum Difficulty {
+  easy
+  medium
+  hard
+}
+
+enum VocabularyStatus {
+  new
+  learning
+  difficult
+  mastered
+}
+
+enum QuizType {
+  meaning
+  word
+  fill_blank
+  collocation
+}
+
+enum MistakeType {
+  toeic_question
+  vocabulary
+}
+
+enum ReviewStatus {
+  new
+  reviewing
+  mastered
+}
+
+enum RecommendationType {
+  toeic_part
+  vocabulary_topic
+  grammar_topic
+}
+
+model User {
+  id                       String                   @id
+  email                    String                   @unique
+  name                     String?
+  targetScore              Int?
+  currentLevel             String?
+  createdAt                DateTime                 @default(now())
+  updatedAt                DateTime                 @updatedAt
+  vocabularyProgress       UserVocabularyProgress[]
+  vocabularyQuizAttempts   VocabularyQuizAttempt[]
+  answers                  UserAnswer[]
+  mistakes                 Mistake[]
+  studyRecommendations     StudyRecommendation[]
+}
+
+model VocabularyItem {
+  id                   String                   @id @default(cuid())
+  word                 String                   @unique
+  meaningVi            String
+  pronunciation        String?
+  partOfSpeech         String
+  topic                String
+  difficulty           Difficulty
+  exampleSentence      String                   @db.Text
+  exampleTranslationVi String                   @db.Text
+  collocations         Json
+  synonyms             Json
+  familyWords          Json?
+  createdAt            DateTime                 @default(now())
+  updatedAt            DateTime                 @updatedAt
+  userProgress         UserVocabularyProgress[]
+  quizAttempts         VocabularyQuizAttempt[]
+  mistakes             Mistake[]
+
+  @@index([word])
+  @@index([topic])
+  @@index([difficulty])
+  @@index([partOfSpeech])
+}
+
+model UserVocabularyProgress {
+  id               String           @id @default(cuid())
+  userId           String
+  vocabularyItemId String
+  status           VocabularyStatus @default(new)
+  reviewCount      Int              @default(0)
+  correctCount     Int              @default(0)
+  wrongCount       Int              @default(0)
+  lastReviewedAt   DateTime?
+  nextReviewAt     DateTime?
+  createdAt        DateTime         @default(now())
+  updatedAt        DateTime         @updatedAt
+  user             User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  vocabularyItem   VocabularyItem   @relation(fields: [vocabularyItemId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, vocabularyItemId])
+  @@index([userId, status])
+  @@index([userId, nextReviewAt])
+}
+
+model VocabularyQuizAttempt {
+  id               String         @id @default(cuid())
+  userId           String
+  vocabularyItemId String
+  quizType         QuizType
+  selectedAnswer   String
+  correctAnswer    String
+  isCorrect        Boolean
+  createdAt        DateTime       @default(now())
+  user             User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  vocabularyItem   VocabularyItem @relation(fields: [vocabularyItemId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([userId, vocabularyItemId])
+}
+
+model ToeicQuestion {
+  id            String       @id @default(cuid())
+  part          Int
+  type          String
+  skill         String
+  difficulty    Difficulty
+  prompt        String       @db.Text
+  passage       String?      @db.Text
+  imageUrl      String?
+  audioUrl      String?
+  options       Json
+  correctAnswer String
+  explanation   String       @db.Text
+  evidence      String?      @db.Text
+  errorType     String
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
+  answers       UserAnswer[]
+  mistakes      Mistake[]
+
+  @@unique([part, prompt])
+  @@index([part, difficulty])
+  @@index([skill])
+  @@index([errorType])
+}
+
+model UserAnswer {
+  id               String        @id @default(cuid())
+  userId           String
+  questionId       String
+  selectedAnswer   String
+  isCorrect        Boolean
+  timeSpentSeconds Int?
+  createdAt        DateTime      @default(now())
+  user             User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question         ToeicQuestion @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([userId, questionId])
+}
+
+model Mistake {
+  id               String          @id @default(cuid())
+  userId           String
+  mistakeType      MistakeType
+  questionId       String?
+  vocabularyItemId String?
+  selectedAnswer   String
+  correctAnswer    String
+  errorType        String
+  aiExplanation    String?         @db.Text
+  reviewStatus     ReviewStatus    @default(new)
+  reviewCount      Int             @default(0)
+  lastReviewedAt   DateTime?
+  createdAt        DateTime        @default(now())
+  updatedAt        DateTime        @updatedAt
+  user             User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question         ToeicQuestion?  @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  vocabularyItem   VocabularyItem? @relation(fields: [vocabularyItemId], references: [id], onDelete: Cascade)
+
+  @@index([userId, reviewStatus])
+  @@index([userId, mistakeType])
+  @@index([userId, createdAt])
+}
+
+model StudyRecommendation {
+  id                         String             @id @default(cuid())
+  userId                     String
+  title                      String
+  reason                     String             @db.Text
+  recommendedType            RecommendationType
+  recommendedPart            Int?
+  recommendedSkill           String?
+  recommendedVocabularyTopic String?
+  createdAt                  DateTime           @default(now())
+  user                       User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
