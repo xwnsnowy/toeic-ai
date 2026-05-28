@@ -23,9 +23,9 @@ Work in small, reviewable slices. Keep the MVP focused on vocabulary and Part 5 
 - [x] Prepare local vocabulary seed data.
 - [x] Build seed validation.
 - [x] Build Prisma seed script.
-- [ ] Seed vocabulary data. Blocked locally until `DATABASE_URL` and `DIRECT_URL` are configured.
+- [x] Seed vocabulary data.
 - [x] Seed 20 original TOEIC Part 5 questions.
-- [ ] Verify seed can run twice without duplicates. Upsert logic is implemented; database verification is blocked until `DATABASE_URL` and `DIRECT_URL` are configured.
+- [x] Verify seed can run twice without duplicates.
 
 ## Sprint 3: Vocabulary Review
 

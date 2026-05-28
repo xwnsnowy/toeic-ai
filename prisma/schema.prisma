@@ -103,6 +103,7 @@ model UserVocabularyProgress {
   @@unique([userId, vocabularyItemId])
   @@index([userId, status])
   @@index([userId, nextReviewAt])
+  @@index([vocabularyItemId])
 }
 
 model VocabularyQuizAttempt {
@@ -119,6 +120,7 @@ model VocabularyQuizAttempt {
 
   @@index([userId, createdAt])
   @@index([userId, vocabularyItemId])
+  @@index([vocabularyItemId])
 }
 
 model ToeicQuestion {
@@ -160,6 +162,7 @@ model UserAnswer {
 
   @@index([userId, createdAt])
   @@index([userId, questionId])
+  @@index([questionId])
 }
 
 model Mistake {
@@ -184,6 +187,8 @@ model Mistake {
   @@index([userId, reviewStatus])
   @@index([userId, mistakeType])
   @@index([userId, createdAt])
+  @@index([questionId])
+  @@index([vocabularyItemId])
 }
 
 model StudyRecommendation {
